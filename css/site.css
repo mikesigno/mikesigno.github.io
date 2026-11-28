@@ -610,3 +610,4 @@ section#book{padding-bottom:0}
 #instagram{padding-top:0!important}
 @media (max-width:1020px){.reel-grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:620px){.reel-grid{grid-template-columns:1fr 1fr;gap:10px}.reel-txt{padding:12px 12px 11px;gap:5px}.reel-txt h3{font-size:13px}.reel-txt .label,.reel-txt .ig{font-size:9.5px}.reel-play{width:28px;height:28px;top:9px;right:9px}}
+.pp-price{margin:14px 0 0;font-family:var(--mono);font-size:15px;letter-spacing:.06em;color:var(--ink)}
